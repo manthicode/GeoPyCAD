@@ -1,0 +1,56 @@
+PySide6 / Qt for Python 6.10.1
+==============================
+
+GeoPyCAD verwendet PySide6 (Qt for Python) und Shiboken6 in der
+Version 6.10.1 sowie die darin enthaltenen Qt-6.10.1-Bibliotheken für
+die grafische Benutzeroberfläche.
+
+PySide6, Shiboken6 und Qt werden von The Qt Company Ltd. und
+Mitwirkenden entwickelt.
+Copyright (C) The Qt Company Ltd. und Mitwirkende.
+
+Lizenz
+------
+GeoPyCAD nutzt diese Komponenten unter der
+GNU Lesser General Public License, Version 3 (LGPL-3.0).
+
+Die LGPL-3.0 ergänzt die GNU General Public License, Version 3
+(GPL-3.0). Beide Lizenztexte liegen in diesem Ordner:
+
+  - LICENSE-LGPL-3.0.txt
+  - LICENSE-GPL-3.0.txt
+
+Diese Komponenten fallen nicht unter die Lizenz von GeoPyCAD.
+
+Austausch der Bibliotheken
+--------------------------
+Die PySide6-, Shiboken6- und Qt-Bibliotheken liegen als eigenständige
+Dateien im Programmverzeichnis von GeoPyCAD (Unterordner
+"_internal/PySide6" und "_internal/shiboken6"). Sie dürfen gemäß
+LGPL-3.0 durch eigene oder geänderte, kompatible Versionen ersetzt
+werden. Rechte, die Ihnen nach der LGPL-3.0 zustehen, werden durch
+die Lizenz von GeoPyCAD nicht eingeschränkt.
+
+Quellcode
+---------
+Den vollständigen Quellcode der verwendeten Versionen erhalten Sie hier:
+
+  PySide6 / Shiboken6 6.10.1:
+    https://download.qt.io/official_releases/QtForPython/
+    https://code.qt.io/cgit/pyside/pyside-setup.git (Tag v6.10.1)
+
+  Qt 6.10.1:
+    https://download.qt.io/official_releases/qt/6.10/6.10.1/
+
+Auf Anfrage stellt der Herausgeber von GeoPyCAD den Quellcode dieser
+Versionen auch selbst zur Verfügung (Kontakt siehe LIZENZ).
+
+Komponenten Dritter in Qt
+-------------------------
+Qt enthält seinerseits Komponenten Dritter (z. B. zlib, libpng,
+FreeType, HarfBuzz, PCRE2). Deren Lizenzen sind aufgeführt unter:
+
+  https://doc.qt.io/qt-6/licenses-used-in-qt.html
+
+Weitere Informationen:
+  https://doc.qt.io/qtforpython-6/licenses.html

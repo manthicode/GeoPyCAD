@@ -1,34 +1,27 @@
-GeoPyCAD – LIZENZ FÜR PROPRIETÄRE SOFTWARE
-========================================
+# GeoPyCAD – Lizenz für proprietäre Software
 
-Copyright © 2026 Marc Buechau
+Copyright © 2026 Marc Büchau  
 Alle Rechte vorbehalten.
 
-1. SOFTWARE
+## 1. Software
 
-GeoPyCAD ist eine proprietäre Software, die von Marc Buechau entwickelt wurde.
+GeoPyCAD ist eine proprietäre Software, die von Marc Büchau entwickelt wurde.
 
-Diese Lizenz gilt für die ursprünglichen Softwarekomponenten von
-GeoPyCAD, die vom Urheberrechtsinhaber erstellt wurden.
+Diese Lizenz gilt für die ursprünglichen Softwarekomponenten von GeoPyCAD, die vom Urheberrechtsinhaber erstellt wurden.
 
-Der Quellcode von GeoPyCAD wird mit dieser Software nicht
-bereitgestellt; durch diese Lizenz werden keinerlei Rechte am
-Quellcode eingeräumt.
+Der Quellcode von GeoPyCAD wird mit dieser Software nicht bereitgestellt; durch diese Lizenz werden keinerlei Rechte am Quellcode eingeräumt.
 
-2. EINRÄUMUNG DES NUTZUNGSRECHTS
+## 2. Einräumung des Nutzungsrechts
 
-Vorbehaltlich der Bestimmungen dieser Lizenz gewährt der
-Urheberrechtsinhaber dem Nutzer ein nicht exklusives,
-nicht übertragbares und nicht unterlizenzierbares Recht zur
-Nutzung der unveränderten Version von GeoPyCAD.
+GeoPyCAD wird unentgeltlich zur Verfügung gestellt.
 
-GeoPyCAD darf für persönliche, bildungsbezogene und kommerzielle
-Zwecke verwendet werden.
+Vorbehaltlich der Bestimmungen dieser Lizenz gewährt der Urheberrechtsinhaber dem Nutzer ein nicht exklusives, nicht übertragbares und nicht unterlizenzierbares Recht zur Nutzung der unveränderten Version von GeoPyCAD.
 
-Die hier eingeräumte Lizenz überträgt dem Nutzer weder das
-Eigentum an GeoPyCAD noch geistige Eigentumsrechte.
+GeoPyCAD darf für persönliche, bildungsbezogene und kommerzielle Zwecke verwendet werden.
 
-3. ZULÄSSIGE NUTZUNG
+Die hier eingeräumte Lizenz überträgt dem Nutzer weder das Eigentum an GeoPyCAD noch geistige Eigentumsrechte.
+
+## 3. Zulässige Nutzung
 
 Der Nutzer darf:
 
@@ -37,10 +30,9 @@ Der Nutzer darf:
 - GeoPyCAD für private, bildungsbezogene und berufliche Zwecke nutzen;
 - mit GeoPyCAD erstellte Dateien generieren und verwenden.
 
-4. UNTERSAGTE NUTZUNG
+## 4. Untersagte Nutzung
 
-Ohne vorherige schriftliche Genehmigung des Urheberrechtsinhabers
-ist es dem Nutzer untersagt:
+Ohne vorherige schriftliche Genehmigung des Urheberrechtsinhabers ist es dem Nutzer untersagt:
 
 - GeoPyCAD selbst zu verkaufen oder anderweitig kommerziell zu vertreiben;
 - GeoPyCAD zu vermieten, zu verleasen, unterzulizenzieren oder anderweitig zu übertragen;
@@ -53,30 +45,29 @@ ist es dem Nutzer untersagt:
 - fälschlicherweise die Urheberschaft oder das Eigentum an GeoPyCAD zu beanspruchen;
 - GeoPyCAD als Teil eines kommerziellen Produkts oder Dienstes zu vertreiben.
 
-5. QUELLCODE
+Abschnitt 6 bleibt hiervon unberührt.
 
-Der Quellcode von GeoPyCAD ist proprietär und nicht Bestandteil
-dieser Distribution. Es wird keine Erlaubnis erteilt, den Quellcode zu beschaffen, zu vervielfältigen, zu verändern, zu veröffentlichen oder weiterzuverbreiten, es sei denn, solche Rechte sind durch geltendes Recht oder die Lizenz einer Komponente von Drittanbietern vorgeschrieben.
+## 5. Quellcode
 
+Der Quellcode von GeoPyCAD ist proprietär und nicht Bestandteil dieser Distribution. Es wird keine Erlaubnis erteilt, den Quellcode zu beschaffen, zu vervielfältigen, zu verändern, zu veröffentlichen oder weiterzuverbreiten, es sei denn, solche Rechte sind durch geltendes Recht oder die Lizenz einer Komponente von Drittanbietern vorgeschrieben.
 
-6. KOMPONENTEN VON DRITTANBIETERN
+## 6. Komponenten von Drittanbietern
 
-GeoPyCAD verwendet Softwarekomponenten von Drittanbietern, darunter unter anderem:
+GeoPyCAD verwendet Softwarekomponenten von Drittanbietern:
 
-- Python Standard Library
-- PySide6
-- PyOpenGL
+- Python (Interpreter und Standardbibliothek)
+- PySide6 / Qt for Python mit Shiboken6 und Qt
+- PyOpenGL und PyOpenGL-accelerate
 - NumPy
-- ezdxf
+- ezdxf mit pyparsing, fontTools und typing_extensions
 
-Diese Komponenten fallen nicht unter diese proprietäre Lizenz.
+Diese Komponenten fallen nicht unter diese proprietäre Lizenz. Für jede Komponente eines Drittanbieters gilt die jeweils zugehörige Lizenz.
 
-Für jede Komponente eines Drittanbieters gilt die jeweils zugehörige Lizenz.
+Die geltenden Lizenzen von Drittanbietern sowie Urheberrechtshinweise finden sich im Verzeichnis „THIRD-PARTY-LICENSES“ und in der Datei „THIRD-PARTY-NOTICES“.
 
-Die geltenden Lizenzen von Drittanbietern sowie Urheberrechtshinweise finden sich im Verzeichnis „THIRD-PARTY-LICENSES“ und/oder in der Datei „THIRD-PARTY-NOTICES“.
+Rechte, die dem Nutzer nach den Lizenzen dieser Komponenten zustehen, bleiben von dieser Lizenz unberührt. Dies gilt insbesondere für das Recht, die unter der GNU Lesser General Public License (LGPL) lizenzierten Bibliotheken PySide6, Shiboken6 und Qt durch eigene oder geänderte Versionen zu ersetzen, sowie für die hierfür erforderlichen Handlungen. Die Beschränkungen der Abschnitte 4 und 5 gelten insoweit nicht.
 
-
-7. MARKENRECHT
+## 7. Markenrecht
 
 „GeoPyCAD“ ist der Name der Software und wird vom Urheberrechtsinhaber als dessen unverwechselbarer Produktname verwendet.
 
@@ -84,41 +75,45 @@ Diese Lizenz gewährt kein Recht, den Namen „GeoPyCAD“, ein dazugehöriges L
 
 Etwaige Markenrechte sind von den im Rahmen dieser Lizenz gewährten Urheberrechten unabhängig.
 
-
-8. EIGENTUM
+## 8. Eigentum
 
 GeoPyCAD und alle vom Urheberrechtsinhaber erstellten Originalkomponenten bleiben Eigentum des Urheberrechtsinhabers.
 
 Durch das Herunterladen, Installieren oder Verwenden von GeoPyCAD werden weder Eigentumsrechte noch Rechte am geistigen Eigentum übertragen.
 
+## 9. Gewährleistung
 
-9. GEWÄHRLEISTUNG
+Da GeoPyCAD unentgeltlich überlassen wird, haftet der Urheberrechtsinhaber für Sach- und Rechtsmängel nur, wenn er einen Mangel arglistig verschwiegen hat.
 
-GeoPyCAD wird „wie besehen“ („as is“) bereitgestellt, soweit dies nach geltendem Recht zulässig ist.
-Der Urheberrechtsinhaber übernimmt keine Gewährleistung hinsichtlich der Funktionalität, Verfügbarkeit, Genauigkeit oder Eignung der Software für einen bestimmten Zweck.
+Der Urheberrechtsinhaber übernimmt insbesondere keine Gewähr für Funktionalität, Verfügbarkeit, Fehlerfreiheit, Genauigkeit oder Eignung der Software für einen bestimmten Zweck.
 
+Mit GeoPyCAD ermittelte Ergebnisse, insbesondere Koordinaten, Strecken, Winkel, Flächen und Volumen, sind vom Nutzer vor ihrer Verwendung eigenverantwortlich zu prüfen.
 
-10. HAFTUNG
+## 10. Haftung
 
-Soweit nach geltendem Recht zulässig, haftet der Urheberrechtsinhaber nicht für Schäden, die aus der Nutzung oder der Unmöglichkeit der Nutzung von GeoPyCAD entstehen.
+Der Urheberrechtsinhaber haftet nur für Vorsatz und grobe Fahrlässigkeit.
 
+Unberührt bleiben die Haftung für Schäden aus der Verletzung des Lebens, des Körpers oder der Gesundheit sowie die Haftung nach dem Produkthaftungsgesetz und nach sonstigen zwingenden gesetzlichen Vorschriften.
 
-11. BEENDIGUNG
+## 11. Beendigung
 
 Alle im Rahmen dieser Lizenz gewährten Rechte erlöschen automatisch, wenn der Nutzer gegen die Bestimmungen dieser Lizenz verstößt.
 
-Im Falle einer solchen Beendigung muss der Nutzer die Nutzung und Verbreitung von GeoPyCAD einstellen. 12. ANWENDBARES RECHT
+Im Falle einer solchen Beendigung muss der Nutzer die Nutzung und Verbreitung von GeoPyCAD einstellen.
 
-Für diese Lizenz gilt das Recht am Hauptwohnsitz des Urheberrechtsinhabers, vorbehaltlich zwingender gesetzlicher Bestimmungen.
+## 12. Anwendbares Recht
 
+Es gilt das Recht der Bundesrepublik Deutschland.
 
-13. KONTAKT
+Ist der Nutzer Verbraucher, bleiben die zwingenden Verbraucherschutzvorschriften des Staates, in dem er seinen gewöhnlichen Aufenthalt hat, unberührt.
+
+## 13. Kontakt
 
 Für Genehmigungen, die nicht durch diese Lizenz abgedeckt sind, wenden Sie sich bitte an:
 
-Marc Buechau
+**Marc Büchau**  
 manthicode@gmail.com
 
+---
 
-Copyright © 2026 Marc Buechau
-Alle Rechte vorbehalten.
+Copyright © 2026 Marc Büchau · Alle Rechte vorbehalten.

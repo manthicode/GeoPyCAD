@@ -1,0 +1,100 @@
+GeoPyCAD – Hinweise zu Komponenten von Drittanbietern
+====================================================
+
+GeoPyCAD enthält die unten aufgeführten Softwarekomponenten von
+Drittanbietern. Sie fallen nicht unter die Lizenz von GeoPyCAD (siehe
+LIZENZ), sondern unter ihre jeweils eigene Lizenz. Die vollständigen
+Lizenztexte liegen im Ordner THIRD-PARTY-LICENSES im jeweils
+angegebenen Unterordner.
+
+Die Namen der Entwickler und Mitwirkenden dieser Komponenten werden
+hier ausschließlich zur Kennzeichnung genannt. Sie haben GeoPyCAD
+weder geprüft noch unterstützen oder empfehlen sie es.
+
+
+-------------------------------------------------------------------
+Python 3.13.9 (Interpreter und Standardbibliothek)
+  Lizenz:     Python Software Foundation License 2.0 (PSF-2.0)
+              (die Datei enthält zusätzlich die Lizenzen der mit
+              Python ausgelieferten Komponenten, u. a. bzip2, libffi,
+              Tcl/Tk sowie Komponenten unter der Apache-2.0-Lizenz)
+  Copyright:  Copyright (c) 2001-2024 Python Software Foundation.
+              All Rights Reserved.
+  Website:    https://www.python.org
+  Lizenztext: THIRD-PARTY-LICENSES/Python-3.13.9/LICENSE.txt
+
+-------------------------------------------------------------------
+PySide6 / Qt for Python 6.10.1, Shiboken6 6.10.1, Qt 6.10.1
+  Lizenz:     GNU Lesser General Public License v3 (LGPL-3.0)
+              (ergänzt die GNU General Public License v3)
+  Copyright:  Copyright (C) The Qt Company Ltd. und Mitwirkende
+  Website:    https://www.qt.io/qt-for-python
+  Quellcode:  siehe NOTICE.txt
+  Lizenztext: THIRD-PARTY-LICENSES/PySide6-6.10.1/NOTICE.txt
+              THIRD-PARTY-LICENSES/PySide6-6.10.1/LICENSE-LGPL-3.0.txt
+              THIRD-PARTY-LICENSES/PySide6-6.10.1/LICENSE-GPL-3.0.txt
+
+-------------------------------------------------------------------
+PyOpenGL 3.1.10
+  Lizenz:     BSD-Lizenz (PyOpenGL / OpenGL-ctypes License),
+              enthält Code unter weiteren BSD-, MIT- und
+              GLE-/FreeGLUT-Lizenzen
+  Copyright:  Copyright (c) 2005-2022, Michael C. Fletcher and
+              Contributors
+  Website:    https://github.com/mcfletch/pyopengl
+  Lizenztext: THIRD-PARTY-LICENSES/PyOpenGL-3.1.10/LICENSE.txt
+              THIRD-PARTY-LICENSES/PyOpenGL-3.1.10/DLLS/
+
+-------------------------------------------------------------------
+PyOpenGL-accelerate 3.1.10
+  Lizenz:     BSD-Lizenz
+  Copyright:  Copyright (c) 2005-2009, Michael C. Fletcher and
+              Contributors
+  Website:    https://github.com/mcfletch/pyopengl
+  Lizenztext: THIRD-PARTY-LICENSES/PyOpenGL-accelerate-3.1.10/LICENSE.txt
+
+-------------------------------------------------------------------
+NumPy 2.4.1
+  Lizenz:     BSD-3-Clause; mitgelieferte Komponenten unter 0BSD,
+              MIT, Zlib, CC0-1.0 sowie OpenBLAS (BSD),
+              LAPACK (BSD) und GCC-Laufzeitbibliothek
+              (GPL-3.0 mit GCC Runtime Library Exception 3.1)
+  Copyright:  Copyright (c) 2005-2025, NumPy Developers.
+  Website:    https://numpy.org
+  Lizenztext: THIRD-PARTY-LICENSES/NumPy-2.4.1/LICENSE.txt
+              (sowie die Dateien in den Unterordnern)
+
+-------------------------------------------------------------------
+ezdxf 1.4.3
+  Lizenz:     MIT
+  Copyright:  Copyright (c) 2020 Manfred Moitzi
+  Website:    https://github.com/mozman/ezdxf
+  Lizenztext: THIRD-PARTY-LICENSES/ezdxf-1.4.3/LICENSE.txt
+
+-------------------------------------------------------------------
+pyparsing 3.3.2   (Abhängigkeit von ezdxf)
+  Lizenz:     MIT
+  Copyright:  Copyright (c) 2003-2025 Paul McGuire
+  Website:    https://github.com/pyparsing/pyparsing
+  Lizenztext: THIRD-PARTY-LICENSES/pyparsing-3.3.2/LICENSE.txt
+
+-------------------------------------------------------------------
+fontTools 4.61.1   (Abhängigkeit von ezdxf)
+  Lizenz:     MIT
+  Copyright:  Copyright (c) 2017 Just van Rossum
+  Website:    https://github.com/fonttools/fonttools
+  Lizenztext: THIRD-PARTY-LICENSES/fontTools-4.61.1/LICENSE.txt
+              THIRD-PARTY-LICENSES/fontTools-4.61.1/LICENSE.external.txt
+
+-------------------------------------------------------------------
+typing_extensions 4.15.0   (Abhängigkeit von ezdxf)
+  Lizenz:     Python Software Foundation License 2.0 (PSF-2.0)
+  Copyright:  Copyright (c) Python Software Foundation
+  Website:    https://github.com/python/typing_extensions
+  Lizenztext: THIRD-PARTY-LICENSES/typing_extensions-4.15.0/LICENSE.txt
+
+-------------------------------------------------------------------
+
+Alle oben genannten Komponenten werden ohne jegliche Gewährleistung
+ihrer jeweiligen Urheber bereitgestellt; maßgeblich sind die
+Haftungsausschlüsse in den jeweiligen Lizenztexten.
