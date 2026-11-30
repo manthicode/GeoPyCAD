@@ -1,6 +1,8 @@
 (() => {
   const translations = {
     de: {
+      trademarkNotice: "„Python“ und das Python-Logo sind Marken der Python Software Foundation (PSF). „Qt“ ist eine Marke von The Qt Company. GeoPyCAD steht in keiner Verbindung zur PSF oder zu The Qt Company.",
+      imprintTrademarkHeading: "Markenhinweis",
       shot_2d_title: "2D-Grafikansicht",
       shot_2d_text: "Orthogonale Draufsicht auf den Grundriss mit Raumflächen und Garage – zum übersichtlichen Konstruieren und Bearbeiten.",
       shot_2d_alt: "2D-Grafikansicht – GeoPyCAD",
@@ -163,6 +165,8 @@
       log130: "Projekt als Datenbank"
     },
     en: {
+      trademarkNotice: "“Python” and the Python logo are trademarks of the Python Software Foundation (PSF). “Qt” is a trademark of The Qt Company. GeoPyCAD is not affiliated with the PSF or The Qt Company.",
+      imprintTrademarkHeading: "Trademark notice",
       shot_2d_title: "2D graphics view",
       shot_2d_text: "Orthographic top view of the floor plan with room areas and garage – for clear construction and editing.",
       shot_2d_alt: "2D graphics view – GeoPyCAD",
@@ -349,6 +353,8 @@
       if (value !== undefined) el.alt = value;
     });
     languageToggle.querySelector(".lang-current").textContent = lang.toUpperCase();
+    const langOther = languageToggle.querySelector(".lang-other");
+    if (langOther) langOther.textContent = lang === "de" ? "EN" : "DE";
     if (menuToggle) menuToggle.setAttribute("aria-label", translations[lang][nav && nav.classList.contains("open") ? "menuClose" : "menuOpen"]);
     languageToggle.setAttribute("aria-label", lang === "de" ? "Switch language to English" : "Sprache auf Deutsch umstellen");
     const page = document.body.dataset.page || "home";
