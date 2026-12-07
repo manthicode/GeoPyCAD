@@ -118,3 +118,19 @@ p,li,blockquote{overflow-wrap:break-word}
   .screen-topbar>span:not(.screen-status){min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 }
 @media(max-width:380px){.brand small{display:none}}
+
+/* Download section */
+.download-panel{background:linear-gradient(135deg,#071a30,#061326 70%)}
+.download-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);gap:1.2rem;align-items:stretch}
+.download-card{display:flex;flex-direction:column;gap:1rem;padding:clamp(1.3rem,3vw,2rem);border:1px solid var(--line);background:rgba(11,32,57,.55)}
+.download-card-main{border-color:var(--line-strong);background:linear-gradient(160deg,rgba(15,42,70,.92),rgba(6,20,37,.96));box-shadow:0 30px 70px rgba(0,0,0,.18)}
+.download-card-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;font: .6rem var(--mono);letter-spacing:.14em;color:#8db4d7;border-bottom:1px solid var(--line);padding-bottom:1rem}
+.download-version{color:var(--blue);letter-spacing:.08em}
+.download-card h3{font-size:1.4rem;letter-spacing:-.04em;margin:0}
+.download-card p{font-size:.8rem;line-height:1.75;color:var(--muted);margin:0}
+.download-card .button{align-self:flex-start}
+.download-meta,.download-date{font: .65rem var(--mono)!important;letter-spacing:.06em}
+.download-card .text-link{margin-top:auto}
+.download-card[hidden],.download-date[hidden]{display:none}
+@media(max-width:1050px){.download-grid{grid-template-columns:1fr 1fr}.download-card-main{grid-column:1/-1}}
+@media(max-width:540px){.download-grid{grid-template-columns:1fr}.download-card .button{align-self:stretch}}

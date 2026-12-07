@@ -130,6 +130,22 @@
       contactEmailLabel: "E-Mail an GeoPyCAD",
       privacyDraftNote: "Die grundlegenden Angaben zu Hosting, Domain und E-Mail-Nutzung beruhen auf den derzeit bekannten Informationen. Offen bleiben einzelne technische und rechtliche Details, die sich nicht allein aus den Website-Dateien oder den bisherigen Angaben sicher ableiten lassen.",
       navDownload: "Download",
+      downloadEyebrow: "DOWNLOAD",
+      downloadTitle: "Herunterladen.<br><em>Kostenlos.</em>",
+      downloadLead: "Die neueste stabile Version für Windows. Einfach entpacken und GeoPyCAD.exe starten – keine Installation nötig.",
+      downloadStableKicker: "NEUESTE VERSION",
+      downloadStableTitle: "Stabile Version",
+      downloadPublished: "Veröffentlicht am",
+      downloadWindows: "Für Windows herunterladen",
+      downloadMeta: "Windows 10 / 11 · 64-Bit · ZIP",
+      downloadNotes: "Release Notes ansehen",
+      downloadBetaKicker: "BETA",
+      downloadBetaTitle: "Beta testen",
+      downloadBetaText: "Neue Funktionen vorab ausprobieren. Fehler sind möglich – Rückmeldungen helfen sehr.",
+      downloadBetaButton: "Beta herunterladen",
+      downloadHintTitle: "Hinweis zum ersten Start",
+      downloadHint: "Windows SmartScreen kann beim ersten Start warnen, weil das Programm noch nicht signiert ist. Klicke auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“.",
+      downloadHistory: "Alle Versionen & Betas",
       menuOpen: "Menü öffnen",
       menuClose: "Menü schließen",
       galleryNoteTitle: "Individualisierung beginnt mit Dir. Gestalte, was du willst.",
@@ -294,6 +310,22 @@
       contactEmailLabel: "Email GeoPyCAD",
       privacyDraftNote: "The basic information about hosting, the domain and email use reflects the information currently available. Some technical and legal details remain open because they cannot be confirmed from the website files or the information provided so far alone.",
       navDownload: "Download",
+      downloadEyebrow: "DOWNLOAD",
+      downloadTitle: "Download.<br><em>Free of charge.</em>",
+      downloadLead: "The latest stable version for Windows. Just unzip it and start GeoPyCAD.exe – no installation required.",
+      downloadStableKicker: "LATEST VERSION",
+      downloadStableTitle: "Stable version",
+      downloadPublished: "Released on",
+      downloadWindows: "Download for Windows",
+      downloadMeta: "Windows 10 / 11 · 64-bit · ZIP",
+      downloadNotes: "View release notes",
+      downloadBetaKicker: "BETA",
+      downloadBetaTitle: "Try the beta",
+      downloadBetaText: "Try new features early. Bugs are possible – feedback is very welcome.",
+      downloadBetaButton: "Download beta",
+      downloadHintTitle: "Note on first launch",
+      downloadHint: "Windows SmartScreen may show a warning on first launch because the program is not yet signed. Click “More info” and then “Run anyway”.",
+      downloadHistory: "All versions & betas",
       menuOpen: "Open menu",
       menuClose: "Close menu",
       galleryNoteTitle: "Customisation starts with you. Design whatever you want.",
@@ -330,7 +362,7 @@
     }
   };
 
-  const htmlKeys = new Set(["heroTitle","softwareTitle","workflowTitle","backgroundTitle","aboutTitle"]);
+  const htmlKeys = new Set(["downloadTitle","heroTitle","softwareTitle","workflowTitle","backgroundTitle","aboutTitle"]);
   const languageToggle = document.getElementById("languageToggle");
   const menuToggle = document.getElementById("menuToggle");
   const nav = document.getElementById("mainNav");
