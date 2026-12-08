@@ -22,7 +22,7 @@ It combines CAD drawing, surveying calculations and 2D/3D visualisation in one s
 - ⬇️ Download: **https://github.com/manthicode/geopycad-releases/releases**
 - ✉️ Support: support@geopycad.com
 
-> **Status:** Beta. The first beta is **v2026.12.a**; the first full release is planned as **v2027.01**.
+> **Status:** Release. The first beta is **v1.1.2**; the first full release has happend **v2026.12**.
 
 ## Why GeoPyCAD?
 
@@ -33,6 +33,9 @@ So I wrote one myself.
 
 I am not a professional programmer. I write the program myself and use AI assistants (ChatGPT and Claude) for
 troubleshooting and for finding suitable methods and libraries.
+
+I began this hobby CAD project in January 2026 and have already spent over 500 hours working on it.
+The code is not yet public, though that could change. Follow the development progress so you don’t miss anything.
 
 **Who is it for?** Experienced users and learners – e.g. for practising, for studying, or for designing your own house.
 
@@ -116,7 +119,7 @@ Earlier development versions used a `1.x.x` numbering (last: 1.1.2-beta).
 GeoPyCAD is **free to use**, but it is **proprietary software** – the source code is not public.
 
 You may download and use the official, unmodified version according to the
-[GeoPyCAD Proprietary Software License](LICENSE.md).
+[GeoPyCAD Proprietary Software License](LIZENZ.pdf).
 Redistribution, resale, modification and publication of GeoPyCAD itself are not permitted without prior
 written permission. Only releases published by the copyright holder at
 [geopycad-releases](https://github.com/manthicode/geopycad-releases/releases) are official versions.
@@ -158,7 +161,7 @@ Es verbindet CAD-Zeichnen, vermessungstechnische Berechnungen und 2D/3D-Darstell
 - ⬇️ Download: **https://github.com/manthicode/geopycad-releases/releases**
 - ✉️ Support: support@geopycad.com
 
-> **Stand:** Beta. Die erste Beta ist **v2026.12.a**, das erste vollständige Release ist als **v2027.01** geplant.
+> **Stand:** Release. Die erste Beta ist **v1.1.2**, das erste vollständige Release ist veröffentlicht **v2026.12**.
 
 ## Warum GeoPyCAD?
 
@@ -169,6 +172,9 @@ Also habe ich es selbst geschrieben.
 
 Ich bin kein Berufsprogrammierer. Ich schreibe das Programm selbst und nutze KI-Assistenten (ChatGPT und Claude) zur
 Fehlersuche und um passende Methoden und Bibliotheken zu finden.
+
+Begonnen habe ich dieses Hobby-CAD-Projekt im Januar 2026 und habe bereits über 500 Stunden daran getüftelt. 
+Noch ist der Code nicht öffentlich. Dies könnte sich ändern. Verfolge den Entwicklungsstand um nichts zu verpassen.
 
 **Für wen?** Für Geübte und Lernende – z. B. zum Üben, fürs Studium oder um das eigene Haus zu konstruieren.
 
@@ -252,7 +258,7 @@ Frühere Entwicklungsstände hatten eine `1.x.x`-Nummerierung (zuletzt 1.1.2-bet
 GeoPyCAD ist **kostenlos nutzbar**, aber **proprietäre Software** – der Quellcode ist nicht öffentlich.
 
 Die offizielle, unveränderte Version darf gemäß der
-[GeoPyCAD Proprietary Software License](LICENSE.md) heruntergeladen und genutzt werden.
+[GeoPyCAD Proprietary Software License](LIZENZ.pdf) heruntergeladen und genutzt werden.
 Weitergabe, Verkauf, Veränderung und Veröffentlichung von GeoPyCAD selbst sind ohne vorherige schriftliche Erlaubnis
 nicht gestattet. Offizielle Versionen sind nur die vom Rechteinhaber unter
 [geopycad-releases](https://github.com/manthicode/geopycad-releases/releases) veröffentlichten Releases.
